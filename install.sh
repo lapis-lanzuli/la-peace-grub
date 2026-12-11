@@ -27,7 +27,6 @@ else
 fi
 
 DEST_DIR="$GRUB_PATH/themes/la-peace-grub/"
-GRUB_SCRIPT="/etc/grub.d/00_early_la_peace_fonts"
 
 echo "[info] hi im la peace"
 
@@ -35,7 +34,6 @@ echo "[warn] you are currently installing the la-peace-grub theme onto your comp
 echo "please review these directories manually before continuing..."
 echo ""
 echo "GRUB_PATH=$GRUB_PATH, SOURCE_DIR=$SOURCE_DIR, DEST_DIR=$DEST_DIR"
-echo "GRUB_SCRIPT=$GRUB_SCRIPT"
 echo
 read -rp "continue? [y/N] " answer
 
@@ -43,21 +41,6 @@ if [[ ! "$answer" =~ ^[Yy]$ ]]; then
     echo "[info] installation cancelled!"
     exit 0
 fi
-
-echo "[info] creating GRUB font loader"
-
-cat > "$GRUB_SCRIPT" <<'EOF'
-#!/bin/sh
-
-cat <<'GRUB'
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoExtraLarge.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoLarge.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoMedium.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoSmall.pf2"
-GRUB
-EOF
-
-chmod +x "$GRUB_SCRIPT"
 
 echo "[info] creating destination directory at $DEST_DIR"
 mkdir -p "$DEST_DIR"
