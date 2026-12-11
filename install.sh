@@ -45,7 +45,6 @@ if [[ ! "$answer" =~ ^[Yy]$ ]]; then
 fi
 
 echo "[info] creating GRUB font loader"
-
 cat > "$GRUB_SCRIPT" <<'EOF'
 #!/bin/sh
 
