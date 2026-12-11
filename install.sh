@@ -52,6 +52,6 @@ cp -r "$SOURCE_DIR". "$DEST_DIR"
 echo "[success] done! :D"
 echo "[success] now, if you want to enable this theme, you want to add/modify this line in /etc/default/grub:"
 echo
-echo "    GRUB_THEME=$DEST_DIR/theme.txt"
+echo "    GRUB_THEME=${DEST_DIR}theme.txt"
 echo
 echo "[success] ...and then regenerate your grub configuration. make sure to do that, duh"
