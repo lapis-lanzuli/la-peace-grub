@@ -31,11 +31,11 @@ DEST_DIR="$GRUB_PATH/themes/la-peace-grub/"
 echo "[info] hi im la peace"
 
 echo "[warn] you are currently installing the la-peace-grub theme onto your computer."
-echo "[warn] please review these directories manually before continuing..."
+echo "please review these directories manually before continuing..."
 echo ""
 echo "GRUB_PATH=$GRUB_PATH, SOURCE_DIR=$SOURCE_DIR, DEST_DIR=$DEST_DIR"
 echo
-read -rp "[warn] continue? [y/N] " answer
+read -rp "continue? [y/N] " answer
 
 if [[ ! "$answer" =~ ^[Yy]$ ]]; then
     echo "[info] installation cancelled!"
@@ -46,7 +46,8 @@ echo "[info] creating destination directory at $DEST_DIR"
 mkdir -p "$DEST_DIR"
 
 echo "[info] copying theme files from $SOURCE_DIR to $DEST_DIR"
-rsync -av --delete "$SOURCE_DIR" "$DEST_DIR"
+rm -rf "${DEST_DIR:?}"*
+cp -r "$SOURCE_DIR". "$DEST_DIR"
 
 echo "[success] done! :D"
 echo "[success] now, if you want to enable this theme, you want to add/modify this line in /etc/default/grub:"
