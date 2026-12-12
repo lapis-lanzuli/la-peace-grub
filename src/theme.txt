@@ -29,7 +29,7 @@ desktop-color: "#0c0c0c"
 }
 
 + label {
-    text = "v26.1.1 | made by Lapis Lanzuli"
+    text = "v26.1.2 | made by Lapis Lanzuli"
     font = "Nunito Regular 24"
     color = "#9c58fc"
 
