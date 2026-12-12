@@ -16,11 +16,11 @@ desktop-color: "#0c0c0c"
 }
 
 + label {
-    text = "please choose a boot entry"
+    text = "choose a boot entry"
     font = "Nunito Regular 48"
     color = "#ffffff"
 
-    left = 18%
+    left = 35%
     top = 7%
     width = 30%
     height = 48
@@ -36,7 +36,7 @@ desktop-color: "#0c0c0c"
     left = 35%
     top = 90%
     width = 30%
-    height = 20
+    height = 24
 
     align = "center"
 }
