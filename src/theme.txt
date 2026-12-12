@@ -2,7 +2,7 @@ desktop-image: "bg.png"
 desktop-color: "#0c0c0c"
 
 + boot_menu {
-    left = 17%
+    left = 18%
     top = 25%
     width = 100%
     height = 50%
@@ -17,11 +17,11 @@ desktop-color: "#0c0c0c"
 
 + label {
     text = "please choose a boot entry"
-    font = "Nunito Regular 36"
+    font = "Nunito Regular 48"
     color = "#ffffff"
 
-    left = 17%
-    top = 5%
+    left = 18%
+    top = 7%
     width = 30%
     height = 48
 
