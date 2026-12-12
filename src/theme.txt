@@ -11,21 +11,21 @@ desktop-color: "#0c0c0c"
     item_color = "#c29ff9"
     selected_item_color = "#ffffff"
 
-    item_height = 86
-    item_padding = 30
+    item_height = 48
+    item_padding = 10
 }
 
 + label {
-    text = "choose a boot entry to start"
+    text = "choose a boot entry"
     font = "Nunito Regular 48"
     color = "#ffffff"
 
-    left = 20%
+    left = 35%
     top = 15%
-    width = 100%
+    width = 30%
     height = 48
 
-    align = "left"
+    align = "center"
 }
 
 + label {
