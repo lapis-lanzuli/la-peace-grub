@@ -7,36 +7,10 @@ desktop-color: "#0c0c0c"
     width = 100%
     height = 50%
 
-    item_font = "Nunito Regular 36"
+    item_font = "Fira Code Regular 36"
     item_color = "#c29ff9"
     selected_item_color = "#ffffff"
 
     item_height = 48
     item_padding = 10
-}
-
-+ label {
-    text = "choose a boot entry"
-    font = "Nunito Regular 48"
-    color = "#ffffff"
-
-    left = 35%
-    top = 7%
-    width = 30%
-    height = 48
-
-    align = "center"
-}
-
-+ label {
-    text = "v26.1.2 | made by Lapis Lanzuli"
-    font = "Nunito Regular 24"
-    color = "#9c58fc"
-
-    left = 35%
-    top = 90%
-    width = 30%
-    height = 24
-
-    align = "center"
 }

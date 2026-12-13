@@ -49,10 +49,7 @@ cat > "$GRUB_SCRIPT" <<'EOF'
 #!/bin/sh
 
 cat <<'GRUB'
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoExtraLarge.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoLarge.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoMedium.pf2"
-loadfont "$prefix/themes/la-peace-grub/fonts/NunitoSmall.pf2"
+loadfont "$prefix/themes/la-peace-grub/fonts/FiraCode36.pf2"
 GRUB
 EOF
 
