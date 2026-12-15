@@ -6,11 +6,11 @@
 
 ## example image
 
-i took this picture on a VM so the resolution is quite low mb
-
-(might look different depending on resolution)
+i took this picture on a VM, i swear it looks better on actual devices
 
 ![preview](preview.png)
+
+(might look different depending on resolution)
 
 but yeah anyways have fun :D
 
