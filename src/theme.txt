@@ -17,12 +17,12 @@ desktop-color: "#0c0c0c"
 
 + label {
     text = "choose a boot entry"
-    font = "Fira Code Regular 48"
+    font = "Fira Code Regular 36"
     color = "#ffffff"
 
-    left = 35%
+    left = 25%
     top = 7%
-    width = 30%
+    width = 50%
     height = 48
 
     align = "center"
@@ -33,9 +33,9 @@ desktop-color: "#0c0c0c"
     font = "Fira Code Regular 24"
     color = "#9c58fc"
 
-    left = 35%
+    left = 25%
     top = 90%
-    width = 30%
+    width = 50%
     height = 24
 
     align = "center"
