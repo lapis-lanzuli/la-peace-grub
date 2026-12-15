@@ -14,3 +14,29 @@ desktop-color: "#0c0c0c"
     item_height = 48
     item_padding = 10
 }
+
++ label {
+    text = "choose a boot entry"
+    font = "Fira Code Regular 48"
+    color = "#ffffff"
+
+    left = 35%
+    top = 7%
+    width = 30%
+    height = 48
+
+    align = "center"
+}
+
++ label {
+    text = "v26.1.2 | made by Lapis Lanzuli"
+    font = "Fira Code Regular 24"
+    color = "#9c58fc"
+
+    left = 35%
+    top = 90%
+    width = 30%
+    height = 24
+
+    align = "center"
+}

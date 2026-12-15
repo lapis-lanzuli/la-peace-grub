@@ -62,9 +62,9 @@ echo "[info] copying theme files from $SOURCE_DIR to $DEST_DIR"
 rm -rf "${DEST_DIR:?}"*
 cp -r "$SOURCE_DIR". "$DEST_DIR"
 
-echo "[success] done! :D"
-echo "[success] now, if you want to enable this theme, you want to add/modify this line in /etc/default/grub:"
+echo "[info] done! :D"
+echo "[info] to enable this theme, add/modify this line in /etc/default/grub"
 echo
 echo "    GRUB_THEME=${DEST_DIR}theme.txt"
 echo
-echo "[success] ...and then regenerate your grub configuration. make sure to do that, duh"
+echo "[info] ...and then regenerate your grub configuration!"
