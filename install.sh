@@ -49,7 +49,9 @@ cat > "$GRUB_SCRIPT" <<'EOF'
 #!/bin/sh
 
 cat <<'GRUB'
+loadfont "$prefix/themes/la-peace-grub/fonts/FiraCode24.pf2"
 loadfont "$prefix/themes/la-peace-grub/fonts/FiraCode36.pf2"
+loadfont "$prefix/themes/la-peace-grub/fonts/FiraCode48.pf2"
 GRUB
 EOF
 
